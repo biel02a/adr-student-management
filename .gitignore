@@ -1,0 +1,23 @@
+# Arquivos locais e credenciais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+*.exe
+*.o
+*.out
+build/
+
+usuarios.txt
+atividades.txt
+respostas.txt
+notas.txt
+logs.txt
