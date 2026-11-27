@@ -1,32 +1,31 @@
 # ADR — Gerenciamento de Alunos
 
-Sistema acadêmico em terminal para gerenciamento de alunos e atividades.
+Reconstrução de portfólio com assistência de IA, baseada no escopo acadêmico registrado. Não corresponde ao código original.
 
-> **Status:** Documentação inicial; implementação não recuperada.
+## Funcionalidades
 
-## Objetivo
+- Cadastro, busca, listagem e remoção de alunos.
+- Atualização de nota entre 0 e 10.
+- Persistência em arquivo TSV e validação de registros.
+- Perfis demonstrativos de administrador e aluno.
 
-Sistema acadêmico em terminal para gerenciamento de alunos e atividades.
+## Execução
 
-## Tecnologias / conceitos
+Requer GCC e, para os testes, Python 3. Em Linux ou WSL:
 
-C, arquivos TXT.
+```bash
+gcc -std=c11 -Wall -Wextra -Werror src/main.c -o adr
+./adr alunos.tsv admin cadastrar 1 "Aluno Exemplo"
+./adr alunos.tsv admin nota 1 8.5
+./adr alunos.tsv aluno buscar 1
+./adr alunos.tsv admin listar
+python3 -m unittest discover -s tests -v
+```
 
-## Escopo registrado
+## Limitações
 
-- Autenticação com perfis administrador/aluno.
-- atividades, respostas e notas.
-- persistência em arquivos.
-- logs previstos.
+Os perfis são parâmetros de demonstração, não autenticação real nem controle de acesso seguro. A busca por identificador não garante privacidade. Use exclusivamente dados fictícios. Não há gerenciamento de atividades, credenciais, logs de auditoria ou acesso concorrente nesta versão. A substituição do arquivo via rename foi projetada para sistemas POSIX; Windows nativo não foi validado.
 
-## Estado da implementação
+## Validação
 
-Esta documentação registra o escopo conhecido do projeto. O código original não está incluído; os recursos descritos não foram verificados nesta preparação. Não há comandos de instalação ou execução confirmados.
-
-## Próximos passos
-
-Código C final e arquivos de exemplo com dados fictícios.
-
-## Créditos e publicação
-
-Projeto de estudo ou portfólio. Confirmar autoria, contribuições de colegas, permissões de dados e licença antes de publicação pública.
+Três testes automatizados foram preparados (CRUD, validação e dados corrompidos). A compilação e a execução ainda não foram verificadas nesta sessão.
