@@ -1,6 +1,5 @@
-# Pendências — ADR — Gerenciamento de Alunos
+# Status do projeto
 
-- [ ] Código C final e arquivos de exemplo com dados fictícios.
-- [ ] Confirmar autoria e autorização para publicar.
-- [ ] Revisar dados, credenciais e licença.
-- [ ] Validar execução e exemplos antes de declarar o projeto concluído.
+O exercício compilou com GCC e passou em três testes em Linux. Os exemplos usam registros fictícios. Os perfis do terminal não são autenticação real; não use dados de alunos reais.
+
+Para evoluir: validar o comportamento em Windows nativo.
