@@ -28,4 +28,4 @@ Os perfis são parâmetros de demonstração, não autenticação real nem contr
 
 ## Validação
 
-Três testes automatizados foram preparados (CRUD, validação e dados corrompidos). A compilação e a execução ainda não foram verificadas nesta sessão.
+Compilação com GCC e três testes passaram em Linux: fluxo de cadastro/notas/remoção, entradas inválidas e tratamento de arquivo corrompido.
