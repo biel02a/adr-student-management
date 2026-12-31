@@ -21,3 +21,7 @@ atividades.txt
 respostas.txt
 notas.txt
 logs.txt
+
+# Gerados pelos comandos do README
+/adr
+*.tsv
